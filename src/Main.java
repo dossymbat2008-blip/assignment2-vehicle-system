@@ -1,13 +1,28 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+public class Main {
+    public static void main(String[] args) {
+        Car car = new Car("Toyota", 2020, 4, "Petrol");
+        Motorcycle moto = new Motorcycle("Yamaha", 2019, false);
+        Truck truck = new Truck("Volvo", 2018, 20.5, 3);
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+
+        Driver d1 = new Driver("Daniyar", "KZ1234");
+        Driver d2 = new Driver("Dana", "KZ5678");
+
+
+        car.setDriver(d1);
+        moto.setDriver(d1);
+        truck.setDriver(d2);
+
+
+        Vehicle[] vehicles = {car, moto, truck};
+
+
+        for (Vehicle v : vehicles) {
+            System.out.println("------------");
+            v.startEngine();
+            v.displayInfo();
+            v.stopEngine();
+            v.showDriver();
+        }
     }
 }
