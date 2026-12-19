@@ -1,3 +1,4 @@
+// Driver can drive one or more vehicles
 public class Driver {
     private String name;
     private String licenseNumber;

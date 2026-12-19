@@ -1,3 +1,4 @@
+// Truck is a subclass of Vehicle
 public class Truck extends Vehicle {
     private double capacity;
     private int numAxles;
@@ -8,17 +9,17 @@ public class Truck extends Vehicle {
         this.numAxles = numAxles;
     }
 
-
+    @Override
     public void startEngine() {
         System.out.println("Truck engine starts: rrrumble!");
     }
 
-
+    @Override
     public void stopEngine() {
         System.out.println("Truck engine stops.");
     }
 
-
+    @Override
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Capacity: " + capacity + " tons, Axles: " + numAxles);

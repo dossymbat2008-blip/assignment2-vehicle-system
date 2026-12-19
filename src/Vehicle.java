@@ -1,3 +1,4 @@
+// Abstract superclass for all vehicles
 public abstract class Vehicle {
     private String brand;
     protected int year;
@@ -8,11 +9,11 @@ public abstract class Vehicle {
         this.year = year;
     }
 
-
+    // abstract methods: every subclass must write them
     public abstract void startEngine();
     public abstract void stopEngine();
 
-
+    // concrete method: the same for all vehicles
     public void displayInfo() {
         System.out.println("Brand: " + brand + ", Year: " + year);
     }
@@ -29,6 +30,7 @@ public abstract class Vehicle {
         this.driver = driver;
     }
 
+    // prints driver info safely
     public void showDriver() {
         if (driver == null) {
             System.out.println("No driver assigned");

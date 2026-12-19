@@ -1,3 +1,4 @@
+// Car is a subclass of Vehicle
 public class Car extends Vehicle {
     private int doors;
     private String fuelType;
@@ -8,17 +9,17 @@ public class Car extends Vehicle {
         this.fuelType = fuelType;
     }
 
-
+    @Override
     public void startEngine() {
         System.out.println("Car engine starts: vroom!");
     }
 
-
+    @Override
     public void stopEngine() {
         System.out.println("Car engine stops.");
     }
 
-
+    @Override
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Doors: " + doors + ", Fuel: " + fuelType);
